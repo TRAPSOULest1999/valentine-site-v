@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="./assets/styles.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <title>Valentine</title>
+</head>
+
+<body>
+  <main class="card" role="main" aria-label="Valentine card">
+    <h1 class="title">Dear Princess Viola…</h1>
+
+    <div class="heart" aria-hidden="true">
+      <img src="./assets/images/1.gif" alt="Valentine animation" class="cat img-fluid">
+    </div>
+
+    <p class="text"></p>
+
+    <div class="btn-container">
+      <button id="primaryBtn" class="button" type="button">STAY</button>
+      <button id="secondaryBtn" class="button button--outline" type="button">LEAVE</button>
+    </div>
+
+    <button id="resetBtn" class="button button__reset" type="button" aria-label="Restart experience">
+      Restart
+    </button>
+
+    <footer class="hint" aria-hidden="true">
+      tip: “leave” triggers the comeback 😉
+    </footer>
+  </main>
+
+  <script src="./assets/script.js"></script>
+</body>
+</html>

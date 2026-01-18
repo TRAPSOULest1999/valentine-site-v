@@ -1,0 +1,151 @@
+/* Optional custom cursor for buttons */
+.button {
+    cursor: url('./images/cursor.png'), auto;
+  }
+  
+  /* Page */
+  body {
+    font-family: "Raleway", sans-serif;
+    color: #AA1B2D;
+    margin: 0;
+    padding: 0;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+    min-height: 100vh;
+    flex-direction: column;
+  
+    background-image: url('./images/cover.jpg');
+    background-size: cover;
+    background-position: center;
+  }
+  
+  /* Card */
+  .card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  
+    border-radius: 30px;
+    padding: 22px;
+    text-align: center;
+    width: 360px;
+  
+    background-color: #ead6d0b3;
+    backdrop-filter: blur(6px);
+  
+    box-shadow: 0 14px 40px rgba(0,0,0,0.18);
+    border: 1px solid rgba(170, 27, 45, 0.15);
+  }
+  
+  .title {
+    font-size: 36px;
+    color: #AA1B2D;
+    padding: 6px 10px;
+    margin: 0 0 6px 0;
+    font-family: "Dancing Script", cursive, sans-serif;
+  }
+  
+  /* Image area */
+  .heart {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+    width: 300px;
+    height: 300px;
+    margin: 8px 0 6px 0;
+  }
+  
+  .img-fluid {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+  
+  /* Text */
+  .text {
+    font-size: 20px;
+    margin: 18px 0 16px 0;
+    min-height: 56px;
+    padding: 0 10px;
+  }
+  
+  /* Buttons */
+  .btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  
+  .button {
+    font-family: "Raleway", sans-serif;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 15px;
+  
+    margin: 6px 0;
+    border-radius: 10px;
+    width: 140px;
+  
+    color: #EAD6D0;
+    background-color: #AA1B2D;
+  
+    transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease, color 120ms ease, border-color 120ms ease;
+  }
+  
+  .button:hover {
+    color: #AA1B2D;
+    background: #EAD6D0;
+    font-weight: 700;
+    box-shadow: 0 10px 18px rgba(170, 27, 45, 0.25);
+    transform: translateY(-1px);
+  }
+  
+  .button:active {
+    transform: translateY(0px) scale(0.98);
+  }
+  
+  /* Outline style (used for LEAVE / NO / etc) */
+  .button--outline {
+    background-color: transparent;
+    color: #AA1B2D;
+    border: 1px solid #AA1B2D;
+  }
+  
+  .button--outline:hover {
+    background-color: #AA1B2D;
+    color: #EAD6D0;
+  }
+  
+  /* Reset button */
+  .button__reset {
+    display: none;
+    width: 100%;
+    margin-top: 12px;
+    background: rgba(170, 27, 45, 0.12);
+    color: #AA1B2D;
+    border: 1px dashed rgba(170, 27, 45, 0.5);
+  }
+  
+  .button__reset:hover {
+    background: rgba(170, 27, 45, 0.18);
+    color: #AA1B2D;
+    box-shadow: none;
+    transform: none;
+  }
+  
+  /* Hint */
+  .hint {
+    margin-top: 10px;
+    font-size: 12px;
+    opacity: 0.75;
+  }
+  
